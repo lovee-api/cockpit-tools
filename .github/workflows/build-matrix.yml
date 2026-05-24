@@ -52,30 +52,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - label: "macos-aarch64"
-            platform: "macos-latest"
-            args: "--target aarch64-apple-darwin"
-            release_dir: "src-tauri/target/aarch64-apple-darwin/release"
-          - label: "macos-x86_64"
-            platform: "macos-latest"
-            args: "--target x86_64-apple-darwin"
-            release_dir: "src-tauri/target/x86_64-apple-darwin/release"
           - label: "macos-universal"
             platform: "macos-latest"
             args: "--target universal-apple-darwin"
-            release_dir: "src-tauri/target/universal-apple-darwin/release"
-          - label: "ubuntu-22.04"
-            platform: "ubuntu-22.04"
-            args: ""
-            release_dir: "src-tauri/target/release"
-          - label: "ubuntu-24.04-arm"
-            platform: "ubuntu-24.04-arm"
-            args: ""
-            release_dir: "src-tauri/target/release"
-          - label: "windows-latest"
-            platform: "windows-latest"
-            args: ""
-            release_dir: "src-tauri/target/release"
+            release_dir: "target/universal-apple-darwin/release"
 
     steps:
       - name: Checkout repository
